@@ -1,0 +1,2 @@
+Model,n_estimators,max_depth,Accuracy,Precision,Recall,F1_Score,ROC_AUC,CV_Accuracy,CV_F1
+Random Forest (Tuned),50,None,0.9254,1.0,0.4737,0.9136,0.895,0.9026,0.8851

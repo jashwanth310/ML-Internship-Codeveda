@@ -1,0 +1,2 @@
+Accuracy,Precision,Recall,ROC_AUC,Epochs
+0.8433,0.4,0.2105,0.7748,18

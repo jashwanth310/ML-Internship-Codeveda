@@ -1,0 +1,2 @@
+Model,Kernel,Params,Accuracy,Precision,Recall,F1_Score,ROC_AUC,CV_Accuracy
+SVM (linear kernel),linear,{'C': 0.01},0.8582,0.0,0.0,0.7927,0.7776,0.8576

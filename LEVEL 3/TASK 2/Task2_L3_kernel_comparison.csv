@@ -1,0 +1,4 @@
+Kernel,Accuracy,Precision,Recall,F1_Score
+linear,0.8731,0.625,0.2632,0.8502
+rbf,0.8582,0.0,0.0,0.7927
+poly,0.8731,1.0,0.1053,0.8261
